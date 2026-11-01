@@ -1,0 +1,159 @@
+.offers{
+    background-color: var(--gz-void);
+}
+.offers > .o-wrapper {
+
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    padding-top: 100px;
+}
+.offers > .o-wrapper > small {
+    text-transform: uppercase;
+    font-size: 13px;
+    padding-left: 10px;
+    letter-spacing: 0.08em;
+    position: relative;
+    color: var(--gz-text-muted);
+    font-family: var(--jb-font), monospace;
+
+}
+.offers > .o-wrapper > small::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    left: 0;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background-color: var(--gz-text-accent);
+}
+.offers > .o-wrapper > h1{
+    font-size: clamp(60px, 12vw, 85px);
+    line-height: 0.86;
+    letter-spacing: -0.05em;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.offers > .o-wrapper > h1 span:last-child {
+    color: var(--gz-text-accent);
+}
+
+.offers > .o-wrapper > h1 span .dot {
+    display: inline-block;
+    height: 12px;
+    width: 12px;
+    margin-left: 4px;
+    background-color: var(--gz-text);
+}
+
+.offers > .o-wrapper > h1 span:last-child .dot {
+    background-color: var(--gz-text-accent);
+}
+
+.offers > .o-wrapper > .offers-cta{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 50px;
+    
+}
+.offers > .o-wrapper > .offers-cta button{
+     border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: 600;
+    color: var(--gz-text);
+    border: 1px solid var(--gz-text-accent);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--gz-void);
+    cursor: pointer;
+}
+.offers > .o-wrapper > .offers-cta button.active{
+    background-color: var(--gz-text-accent);
+    color: var(--gz-void);
+}
+.offer-cards{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.offer-cards > .o-card{
+    border: 1px solid var(--gz-edge);
+    border-radius: 14px;
+    padding: 20px;
+    background-color: var(--gz-text-accent);
+    /* color: var(--gz-void); */
+    color:#06061c;
+    max-width: 350px;
+    width: 100%;
+}
+
+.offer-cards > .o-card > .small{
+    display:flex;
+align-items: center;
+justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-family: var(--jb-font), monospace;
+}
+.offer-cards > .o-card > h2{
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.offer-cards > .o-card > .offer-title{
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+}
+.offer-cards > .o-card > p{
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+.offer-cards > .o-card > .offer-cta{
+
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px dotted #06061c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.offer-cards > .o-card > .offer-cta > .code{
+font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+.offer-cards > .o-card > .offer-cta > a{
+    padding: 5px 16px;
+    border-radius: 20px;
+    border: 1.5px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--gz-void);
+    text-decoration: none;
+    color: var(--gz-text-accent);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .25s ease-in-out;
+}
+.offer-cards > .o-card > .offer-cta > a:hover{
+    /* background-color: var(--gz-text-); */
+    color: var(--gz-text);
+}
