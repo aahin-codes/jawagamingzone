@@ -5,6 +5,7 @@ import Footer from "./components/Footer/Footer";
 import NotFound from "./pages/Error/NotFound";
 import OnProcess from "./pages/OnProcess/OnProcess";
 import { Routes, Route } from "react-router-dom";
+import GamesLibrary from "./pages/GamesLibrary/GamesLibrary";
 
 
 function App() {
@@ -16,7 +17,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/shop/games" element={<OnProcess page="games" />} />
+        <Route path="/shop/games" element={<GamesLibrary/>} />
         <Route path="/shop/offers" element={<OnProcess page="offers" />} />
         <Route path="/shop/tournament" element={<OnProcess page="tournament" />} />
         <Route path="/shop/leaderboard" element={<OnProcess page="leaderboard" />} />
